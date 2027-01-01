@@ -99,8 +99,8 @@ class Halo(object):
 
         environment = get_environment()
 
-        def clean_up(args):
-            """Handle cell execution"""
+        def clean_up(*args):
+            """Handle cell execution and interpreter exit"""
             self.stop()
 
         if environment in ("ipython", "jupyter"):
